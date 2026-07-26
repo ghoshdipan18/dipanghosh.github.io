@@ -1,0 +1,1 @@
+console.log('Dipan Ghosh Portfolio initialized successfully.');

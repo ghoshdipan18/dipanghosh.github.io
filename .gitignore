@@ -1,0 +1,20 @@
+# Operating System files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Code Editor & IDE Configs
+.vscode/
+.idea/
+*.swp
+
+# Node / Build tools
+node_modules/
+npm-debug.log*
+
+# Python & Local Temp Data
+__pycache__/
+*.pyc
+*.env
+data/
+.venv/
